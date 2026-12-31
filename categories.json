@@ -1,9 +1,0 @@
-{
-  "מגני מסך": ["screen protector", "tempered glass", "glass film", "hd glass"],
-  "לרכב": ["car", "carplay", "android auto", "tire", "tyre", "jump starter", "engine", "motorcycle", "obd", "blower"],
-  "תאורה": ["led strip", "cob led", "ceiling", "fan light", "lamp", "night light", "light bulb"],
-  "יצירה ומשחק": ["paint", "painting", "marker pen", "toy", "squishy", "craft", "puzzle", "3d printing", "building block"],
-  "טיפוח ומשפחה": ["hair", "beauty", "makeup", "shaver", "baby", "kids", "dog", "cat", "pet"],
-  "טעינה וכבלים": ["charger", "charging", "cable", "power bank", "usb c", "usb-c"],
-  "לבית": ["clean", "cleaning", "cleaner", "kitchen", "bathroom", "vacuum", "dispenser", "holder", "storage", "stain", "mop", "dust bag", "brush", "shopping cart", "home", "household"]
-}
